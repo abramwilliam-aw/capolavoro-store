@@ -17,7 +17,7 @@
 
   <!-- Top Announcement Bar -->
   <div class="top-bar">
-    <div class="top-bar-inner">
+    <div class="top-bar-inner" id="topBarText">
       <span>FREE EXPRESS SHIPPING ON ORDERS OVER LE 2,500</span>
       <span class="top-bar-dot">•</span>
       <span>NEW DROP LIVE NOW</span>
@@ -30,20 +30,14 @@
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#hero" class="nav-link active">HOME</a>
         <div class="nav-dropdown">
-          <a href="#latest" class="nav-link">CATEGORIES</a>
-          <div class="dropdown-menu">
-            <a href="#latest">Latest Drops</a>
-            <a href="#men">Men Collection</a>
-            <a href="#women">Women Collection</a>
-            <a href="#socks">Socks Collection</a>
-            <a href="#sport">Sport Collection</a>
-          </div>
+          <a href="#storeMain" class="nav-link">CATEGORIES</a>
+          <div class="dropdown-menu" id="navDropdownMenu"></div>
         </div>
         <a href="#contact" class="nav-link">CONTACT</a>
       </nav>
 
-      <a href="#hero" class="brand-logo" aria-label="Capolavoro Home">
-        <img src="logo.png" alt="CAPOLAVORO Logo" />
+      <a href="#hero" class="brand-logo" aria-label="Brand Home">
+        <img src="logo.png" alt="CAPOLAVORO Logo" id="brandLogoImg" />
       </a>
 
       <div class="header-actions">
@@ -75,15 +69,7 @@
   </header>
 
   <!-- Mobile Nav Drawer -->
-  <div class="mobile-nav" id="mobileNav">
-    <a href="#hero" class="mobile-nav-link">HOME</a>
-    <a href="#latest" class="mobile-nav-link">LATEST PRODUCTS</a>
-    <a href="#men" class="mobile-nav-link">MEN COLLECTION</a>
-    <a href="#women" class="mobile-nav-link">WOMEN COLLECTION</a>
-    <a href="#socks" class="mobile-nav-link">SOCKS COLLECTION</a>
-    <a href="#sport" class="mobile-nav-link">SPORT COLLECTION</a>
-    <a href="#contact" class="mobile-nav-link">CONTACT</a>
-  </div>
+  <div class="mobile-nav" id="mobileNav"></div>
 
   <!-- Search Overlay -->
   <div class="search-overlay" id="searchOverlay">
@@ -97,7 +83,7 @@
   <!-- Hero Section -->
   <section class="hero" id="hero">
     <div class="hero-media">
-      <img src="assets/hero-banner.jpg" alt="Capolavoro Streetwear & Athletic Collection" class="hero-img" />
+      <img src="assets/hero-banner.jpg" alt="Streetwear & Athletic Collection" class="hero-img" id="heroImg" />
       <div class="hero-vignette"></div>
       <!-- Animated Moving Energy Lines -->
       <svg class="hero-moving-lines" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true">
@@ -107,14 +93,14 @@
     </div>
 
     <div class="hero-content">
-      <div class="hero-badge reveal">NEW SEASON DROP 2026</div>
+      <div class="hero-badge reveal" id="heroBadge">NEW SEASON DROP 2026</div>
       <h1 class="hero-title reveal">
-        <span>ELEVATE YOUR</span>
-        <span class="cyan-glow">PERFORMANCE</span>
+        <span id="heroTitle1">ELEVATE YOUR</span>
+        <span class="cyan-glow" id="heroTitle2">PERFORMANCE</span>
       </h1>
-      <p class="hero-subtitle reveal">Heavyweight streetwear &amp; technical athletic wear engineered with zero compromises.</p>
-      <a href="#latest" class="shop-now-btn reveal">
-        <span>SHOP NOW</span>
+      <p class="hero-subtitle reveal" id="heroSubtitle">Heavyweight streetwear &amp; technical athletic wear engineered with zero compromises.</p>
+      <a href="#storeMain" class="shop-now-btn reveal">
+        <span id="heroBtnText">SHOP NOW</span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
           <line x1="5" y1="12" x2="19" y2="12"></line>
           <polyline points="12 5 19 12 12 19"></polyline>
@@ -125,93 +111,11 @@
 
   <!-- Moving Marquee Line -->
   <div class="marquee-banner" aria-label="Brand Tagline">
-    <div class="marquee-track">
-      <div class="marquee-content">
-        <span>NO FRAME NO LIMITS</span>
-        <span class="marquee-sep">✦</span>
-        <span>NO FRAME NO LIMITS</span>
-        <span class="marquee-sep">✦</span>
-        <span>NO FRAME NO LIMITS</span>
-        <span class="marquee-sep">✦</span>
-        <span>NO FRAME NO LIMITS</span>
-        <span class="marquee-sep">✦</span>
-        <span>NO FRAME NO LIMITS</span>
-        <span class="marquee-sep">✦</span>
-      </div>
-      <div class="marquee-content" aria-hidden="true">
-        <span>NO FRAME NO LIMITS</span>
-        <span class="marquee-sep">✦</span>
-        <span>NO FRAME NO LIMITS</span>
-        <span class="marquee-sep">✦</span>
-        <span>NO FRAME NO LIMITS</span>
-        <span class="marquee-sep">✦</span>
-        <span>NO FRAME NO LIMITS</span>
-        <span class="marquee-sep">✦</span>
-        <span>NO FRAME NO LIMITS</span>
-        <span class="marquee-sep">✦</span>
-      </div>
-    </div>
+    <div class="marquee-track" id="marqueeTrack"></div>
   </div>
 
-  <!-- Main Storefront -->
-  <main class="store-main">
-    <!-- Our Latest Products -->
-    <section class="collection-section" id="latest">
-      <div class="section-header reveal">
-        <h2 class="section-title">Our latest products</h2>
-        <div class="moving-divider"><span></span></div>
-      </div>
-      <div class="product-grid" id="grid-latest"></div>
-      <div class="section-footer reveal">
-        <button class="view-all-btn" data-collection="latest">VIEW ALL</button>
-      </div>
-    </section>
-
-    <!-- MEN Collection -->
-    <section class="collection-section" id="men">
-      <div class="section-header reveal">
-        <h2 class="section-title"><span>MEN</span> Collection</h2>
-        <div class="moving-divider"><span></span></div>
-      </div>
-      <div class="product-grid" id="grid-men"></div>
-      <div class="section-footer reveal">
-        <button class="view-all-btn" data-collection="men">VIEW ALL</button>
-      </div>
-    </section>
-
-    <!-- WOMEN Collection -->
-    <section class="collection-section" id="women">
-      <div class="section-header reveal">
-        <h2 class="section-title"><span>WOMEN</span> Collection</h2>
-        <div class="moving-divider"><span></span></div>
-      </div>
-      <div class="product-grid" id="grid-women"></div>
-      <div class="section-footer reveal">
-        <button class="view-all-btn" data-collection="women">VIEW ALL</button>
-      </div>
-    </section>
-
-    <!-- SOCKS Collection -->
-    <section class="collection-section" id="socks">
-      <div class="section-header reveal">
-        <h2 class="section-title"><span>SOCKS</span> Collection</h2>
-        <div class="moving-divider"><span></span></div>
-      </div>
-      <div class="product-grid" id="grid-socks"></div>
-      <div class="section-footer reveal">
-        <button class="view-all-btn" data-collection="socks">VIEW ALL</button>
-      </div>
-    </section>
-
-    <!-- SPORT Collection -->
-    <section class="collection-section sport-section" id="sport">
-      <div class="section-header reveal">
-        <h2 class="section-title"><span>SPORT</span> Collection</h2>
-        <div class="moving-divider"><span></span></div>
-      </div>
-      <div class="sport-grid" id="grid-sport"></div>
-    </section>
-  </main>
+  <!-- Main Storefront (Dynamically rendered from Spreadsheet / Fallback) -->
+  <main class="store-main" id="storeMain"></main>
 
   <!-- Secondary Moving Line before Contact -->
   <div class="laser-line-separator" aria-hidden="true">
@@ -226,40 +130,40 @@
         <div class="contact-table">
           <div class="contact-row">
             <span class="contact-label">EMAIL</span>
-            <a href="mailto:capolavoro@gmail.com" class="contact-value">CAPOLAVORO@GMAIL.COM</a>
+            <a href="mailto:capolavoro@gmail.com" class="contact-value" id="contactEmail">CAPOLAVORO@GMAIL.COM</a>
           </div>
           <div class="contact-row">
             <span class="contact-label">PHONE</span>
-            <a href="tel:+201000000000" class="contact-value">+20 100 000 0000</a>
+            <a href="tel:+201000000000" class="contact-value" id="contactPhone">+20 100 000 0000</a>
           </div>
           <div class="contact-row">
             <span class="contact-label">FACEBOOK</span>
-            <a href="https://facebook.com" target="_blank" rel="noopener" class="contact-value">WWW.FACEBOOK.COM/CAPOLAVORO</a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="contact-value" id="contactFacebook">WWW.FACEBOOK.COM/CAPOLAVORO</a>
           </div>
           <div class="contact-row">
             <span class="contact-label">INSTAGRAM</span>
-            <a href="https://instagram.com" target="_blank" rel="noopener" class="contact-value">WWW.INSTAGRAM.COM/CAPOLAVORO</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="contact-value" id="contactInstagram">WWW.INSTAGRAM.COM/CAPOLAVORO</a>
           </div>
           <div class="contact-row">
             <span class="contact-label">TIKTOK</span>
-            <a href="https://tiktok.com" target="_blank" rel="noopener" class="contact-value">WWW.TIKTOK.COM/@CAPOLAVORO</a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener" class="contact-value" id="contactTiktok">WWW.TIKTOK.COM/@CAPOLAVORO</a>
           </div>
         </div>
       </div>
 
       <div class="footer-right reveal" aria-hidden="true">
-        <div class="watermark-c">C</div>
-        <img src="logo.png" alt="" class="footer-crown-accent" />
+        <div class="watermark-c" id="footerWatermarkC">C</div>
+        <img src="logo.png" alt="" class="footer-crown-accent" id="footerLogoImg" />
       </div>
     </div>
 
-    <div class="footer-tagline">NO FRAME NO LIMITS</div>
+    <div class="footer-tagline" id="footerTagline">NO FRAME NO LIMITS</div>
 
     <div class="footer-bottom">
-      <span>&copy; 2026 CAPOLAVORO. ALL RIGHTS RESERVED.</span>
+      <span id="footerCopyright">&copy; 2026 CAPOLAVORO. ALL RIGHTS RESERVED.</span>
       <div class="footer-links">
-        <a href="#latest">PRIVACY POLICY</a>
-        <a href="#latest">TERMS OF SERVICE</a>
+        <a href="#storeMain">PRIVACY POLICY</a>
+        <a href="#storeMain">TERMS OF SERVICE</a>
       </div>
     </div>
   </footer>
@@ -294,6 +198,7 @@
   <!-- Toast Notification -->
   <div class="toast" id="toast"></div>
 
+  <script src="sheet-config.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
